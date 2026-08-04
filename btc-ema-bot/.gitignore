@@ -1,0 +1,31 @@
+# Credenciais — NUNCA subir isso pro Git
+.env
+.env.local
+*.env
+
+# Estado e registros locais do bot (dados sensíveis/pessoais, não código)
+bot_state.json
+trades_log.csv
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+venv_bot/
+.venv/
+*.egg-info/
+
+# Node / Next.js (dashboard)
+node_modules/
+.next/
+out/
+.vercel/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
